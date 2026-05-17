@@ -1,0 +1,18 @@
+import time
+
+sessions = int(input("Enter number of study sessions: "))
+
+total = 0
+
+for i in range(sessions):
+    print("\n📚 Study time started (25 minutes)")
+
+    time.sleep(1)   # 25 minutes study
+
+    total += 25
+
+    if i != sessions - 1:
+        print("☕ Break time (5 minutes)")
+        time.sleep(5 * 60)   # 5 minutes break
+
+print("\n✅ Total study time:", total, "minutes")
